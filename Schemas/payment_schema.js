@@ -1,7 +1,6 @@
 import Joi from "joi";
-import mongoose from "mongoose";
 
-export const paymentSchema = new mongoose.Schema({
+export const paymentSchema = Joi.object({
   email: Joi.string().email().required(),
   phone: Joi.string().min(10).max(15).required(),
   provider: Joi.string().valid("mtn", "airtel", "vodafone").required(),
