@@ -1,0 +1,35 @@
+{
+  "name": "payment",
+  "version": "1.0.0",
+  "description": "payment platform with paystack",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Deslinc/payment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Deslinc/payment/issues"
+  },
+  "homepage": "https://github.com/Deslinc/payment#readme",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "mongoose": "^8.18.0",
+    "nodemon": "^3.1.10",
+    "normalize-mongoose": "^1.0.0",
+    "save-dev": "^0.0.1-security"
+  }
+}
